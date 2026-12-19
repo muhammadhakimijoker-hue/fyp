@@ -1,0 +1,10 @@
+{
+  "name": "mathsmart",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MathSmart \u2013 university maths learning app with AI tutor (web/PWA with Android & iOS UI modes)",
+  "scripts": {
+    "dev": "node dev-server.js",
+    "test": "node --test"
+  }
+}

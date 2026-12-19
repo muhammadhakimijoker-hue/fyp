@@ -1,0 +1,14 @@
+node_modules/
+.env
+.env.*
+!.env.example
+.vercel/
+# .NET / Visual Studio
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.apk
+*.aab
+.DS_Store
